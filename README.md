@@ -6,6 +6,8 @@ A chaos mod for **[sm64coopdx](https://github.com/coop-deluxe/sm64coopdx)** (Sup
 something happens to the lobby: moon gravity, a blizzard, a meteor shower, reversed controls, a boss fight. You pick
 how effects are chosen: at random, by a vote in the game, or by **your Twitch chat** typing numbers.
 
+Inspired by [Chaos Mod for GTA V](https://github.com/gta-chaos-mod/ChaosModV).
+
 > **Why isn't this on the sm64coopdx mods site?** This project was made with the help of AI, and I don't believe it
 > would be accepted there for that reason. So it lives here instead. See the [AI disclaimer](#ai-disclaimer).
 
