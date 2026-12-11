@@ -24,7 +24,7 @@ local function apply_face(entry)
     local face = FACES[(entry.seed % #FACES) + 1]
     local info = get_texture_info(face.tex)
     if info == nil then
-        djui_chat_message_create("\\#ff8080\\Cursed Textures needs face images, which are not included in the download.")
+        djui_chat_message_create("\\#ff8080\\Cursed Textures is missing its face images (the textures folder in the chaos mod folder).")
         return
     end
     for _, name in ipairs(C.CURSED_TEXTURES or {}) do texture_override_set(name, info) end

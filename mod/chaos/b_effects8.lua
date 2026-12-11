@@ -300,9 +300,8 @@ C.register({
 })
 
 -- Mario Goombas: ordinary Goombas wearing Mario's model. A Goomba's own walk doesn't fit Mario's body (he walked
--- on his bottom), so just before each one is drawn we give it Mario's real walking animation. That animation is
--- copied out of the player's own game by tools/make_faces.py (local-data/b_anim_mario_walk.lua, never published)
--- and registered here. Without it, they borrow your Mario's current animation instead (they copy what you do).
+-- on his bottom), so just before each one is drawn we give it our own walking animation (b_anim_chaos_walk.lua,
+-- made from sine waves by tools/make_chaos_walk.py). Without it, they borrow your Mario's current animation.
 local WALK = nil
 local function load_walk()
     if WALK ~= nil or Chaos.MARIO_WALK_ANIM == nil then return end

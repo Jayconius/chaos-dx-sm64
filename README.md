@@ -32,9 +32,6 @@ The game itself is **not** included. You need your own copy of sm64coopdx. Built
 - **123 effects**: 50 Help, 69 Hinder and 4 rare bosses. Movement, controls, camera tricks, weather, falling meteors
   and bombs, a Boo you can barely steer, a bird that carries you off, wall running, Mario-faced Goombas, Toad's
   never-ending tutorial and more. See the [full effects list](EFFECTS.md) with copyable commands.
-- Two effects use Nintendo artwork that can't be shared, so the download doesn't include it: **Cursed Textures**
-  (needs face images, and is skipped without them) and **Mario Goombas** (without its walking animation they copy
-  your own movements instead, which still works).
 - **Three ways to pick effects**: random (RNG), lobby vote (`/vote 1-9`), or Twitch chat vote (with the Companion app).
 - **Greed meter**: if the lobby keeps voting Help, fewer Help options show up; vote Hinder and they come back.
   Three Hinders in a row earns a longer Help (streak bonus).

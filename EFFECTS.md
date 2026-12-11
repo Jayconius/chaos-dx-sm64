@@ -7,7 +7,6 @@ paste it into the game chat and press Enter.
 - To turn an effect off instead, use `/chaos disable <effect>` (for example `/chaos disable drunk`), or set its rarity to 0 in **Effect Rarity**.
 - `/chaos list` shows the same list in the game.
 - **Rarity** is how often an effect is picked, from 0 (off) to 10 (very common). 5 is normal, so an effect at 10 shows up twice as often as one at 5. The numbers below are the defaults; change them in the game under **Effect Rarity** (mod menu, or `/chaos effects`).
-- **Cursed Textures** needs face images that can't be shared (they come from the game), so it only appears for hosts who made them. See the README.
 
 **123 effects:** 50 Help, 69 Hinder and 4 bosses.
 
