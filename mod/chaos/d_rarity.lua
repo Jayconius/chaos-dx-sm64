@@ -23,7 +23,11 @@ C.DEFAULT_RARITY = {
     boss_goomba = 1, boss_wiggler = 1, boss_king_whomp = 1, boss_big_boo = 1,
 }
 
-function C.default_rarity(id) return C.DEFAULT_RARITY[id] or 5 end
+-- an effect may carry its own default (`defaultRarity`), so new batches needn't edit the table above
+function C.default_rarity(id)
+    local def = C.effects[id]
+    return C.DEFAULT_RARITY[id] or (def ~= nil and def.defaultRarity) or 5
+end
 
 function C.set_rarity(id, value, save)
     local def = C.effects[id]

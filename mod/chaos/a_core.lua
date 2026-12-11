@@ -26,6 +26,7 @@ local GREED_STEP = { [0] = 0, [1] = 8, [2] = 15 }
 --   id (string, unique), name, kind ("help" | "hinder"), scope ("player" | "world"),
 --   duration (seconds, 0 = instant), target ("all" | "random"), weight (default 1), enabled (default true),
 --   minPlayers (optional: only offered/rolled when at least this many players are in the lobby),
+--   available (optional function: return false to keep the effect out of rolls and votes, e.g. missing files),
 --   onStart(entry), onMario(m, entry), onEnd(entry)  -- all optional
 function C.register(def)
     assert(type(def) == "table", "chaos: effect must be a table")
@@ -61,7 +62,8 @@ local function candidates(kind, taken)
     for _, id in ipairs(C.order) do
         local def = C.effects[id]
         if def.enabled and def.kind == kind and not taken[id] and not (def.group and C.blocked[def.group])
-            and (def.minPlayers == nil or C.playerCount >= def.minPlayers) then
+            and (def.minPlayers == nil or C.playerCount >= def.minPlayers)
+            and (def.available == nil or def.available() ~= false) then
             local w = def.weight
             -- avoid immediate repeats
             for _, r in ipairs(C.recent) do

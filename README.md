@@ -15,7 +15,7 @@ Inspired by [Chaos Mod for GTA V](https://github.com/gta-chaos-mod/ChaosModV).
 
 | | Download | What it is |
 |---|---|---|
-| **Chaos DX mod** | [**Latest mod release**](https://github.com/Jayconius/chaos-dx-sm64/releases/tag/mod-v1.1.0) | The mod for sm64coopdx (a `chaos` folder) |
+| **Chaos DX mod** | [**Latest mod release**](https://github.com/Jayconius/chaos-dx-sm64/releases/tag/mod-v1.2.0) | The mod for sm64coopdx (a `chaos` folder) |
 | **Chaos Companion app** | [**Latest app release**](https://github.com/Jayconius/chaos-dx-sm64/releases/tag/companion-v0.1.0) | Optional Windows app for Twitch chat voting and OBS overlays |
 
 The game itself is **not** included. You need your own copy of sm64coopdx. Built and tested with **sm64coopdx v1.5.1**.
@@ -29,8 +29,12 @@ The game itself is **not** included. You need your own copy of sm64coopdx. Built
 
 ## What it does
 
-- **65 effects**: 29 Help, 32 Hinder and 4 rare bosses. Movement, controls, weather, falling meteors and bombs,
-  a Boo you can barely steer, a bird that carries you off, Hot Potato, Lights Out and more. See the [full effects list](EFFECTS.md) with copyable commands.
+- **123 effects**: 50 Help, 69 Hinder and 4 rare bosses. Movement, controls, camera tricks, weather, falling meteors
+  and bombs, a Boo you can barely steer, a bird that carries you off, wall running, Mario-faced Goombas, Toad's
+  never-ending tutorial and more. See the [full effects list](EFFECTS.md) with copyable commands.
+- Two effects use Nintendo artwork that can't be shared, so the download doesn't include it: **Cursed Textures**
+  (needs face images, and is skipped without them) and **Mario Goombas** (without its walking animation they copy
+  your own movements instead, which still works).
 - **Three ways to pick effects**: random (RNG), lobby vote (`/vote 1-9`), or Twitch chat vote (with the Companion app).
 - **Greed meter**: if the lobby keeps voting Help, fewer Help options show up; vote Hinder and they come back.
   Three Hinders in a row earns a longer Help (streak bonus).
@@ -41,7 +45,7 @@ The game itself is **not** included. You need your own copy of sm64coopdx. Built
 
 ## Installing the mod
 
-1. Download **`chaos-dx-mod.zip`** from the [mod release](https://github.com/Jayconius/chaos-dx-sm64/releases/tag/mod-v1.1.0).
+1. Download **`chaos-dx-mod.zip`** from the [mod release](https://github.com/Jayconius/chaos-dx-sm64/releases/tag/mod-v1.2.0).
 2. Unzip it. You get a folder called **`chaos`**. Keep that name, because the Companion app finds the mod by it.
 3. Put the `chaos` folder in the **`mods`** folder next to `sm64coopdx.exe`
    (or in `%APPDATA%\sm64coopdx\mods`, which every copy of the game on your PC shares; just don't use both).

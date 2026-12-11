@@ -91,6 +91,27 @@ local function clear_all()
     active = {}
 end
 
+-- For Helps that act on other running effects (Cleanse, Clear Skies, Time Warp). Every player runs these at the
+-- same moment, so everyone's list stays the same. Instant effects are left out.
+function C.each_active(fn)
+    for _, entry in ipairs(active) do
+        if not entry.instant then fn(entry) end
+    end
+end
+function C.end_active_where(pred)
+    local n = 0
+    for i = #active, 1, -1 do
+        local entry = active[i]
+        if not entry.instant and pred(entry) then
+            end_entry(entry)
+            table.remove(active, i)
+            n = n + 1
+        end
+    end
+    return n
+end
+C.FPS = FPS
+
 local function start_effect(id, durationSecs, target, seed, bonus)
     if id == "__clear" then
         clear_all()
@@ -104,6 +125,8 @@ local function start_effect(id, durationSecs, target, seed, bonus)
         local old = active[i]
         if old.id == id and old.target == target and not old.instant then
             old.frames = math.max(old.frames, durationSecs * FPS)
+            old.seed = seed
+            if def.onAgain ~= nil then safe(old, def.onAgain, old) end   -- e.g. Cursed Textures picks a new face
             local color = (def.kind == "help") and "\\#80ff80\\" or "\\#ff8080\\"
             djui_chat_message_create(color .. "CHAOS: " .. def.name .. " again!\\#ffffff\\ (timer reset)")
             return
@@ -816,7 +839,12 @@ local function on_chaos(msg)
         clear_everyone()
         djui_chat_message_create("Chaos: Off")
     elseif cmd == "now" then
-        local id = (arg ~= "" and C.effects[arg] ~= nil) and arg or C.roll(math.random)
+        -- an unknown name used to fire a random effect instead, which looked like the wrong effect firing
+        if arg ~= "" and C.effects[arg] == nil then
+            djui_chat_message_create("No effect called '" .. arg .. "'. /chaos list shows them.")
+            return true
+        end
+        local id = (arg ~= "") and arg or C.roll(math.random)
         if id ~= nil then C.note_fired(id); fire_effect(id) end
     elseif cmd == "clear" then
         clear_everyone()
