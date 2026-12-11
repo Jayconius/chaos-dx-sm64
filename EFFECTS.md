@@ -14,301 +14,401 @@ paste it into the game chat and press Enter.
 
 ## Help effects
 
-**Speed Boost** · default rarity 6
+**Speed Boost** · 20 seconds · default rarity 6
+
+You run much faster.
 
 ```
 /chaos now speed_boost
 ```
 
-**Moon Gravity** · default rarity 6
+**Moon Gravity** · 20 seconds · default rarity 6
+
+Low gravity: jumps go higher and you fall slowly.
 
 ```
 /chaos now moon_gravity
 ```
 
-**Super Jump** · default rarity 6
+**Super Jump** · 20 seconds · default rarity 6
+
+Every jump goes much higher.
 
 ```
 /chaos now super_jump
 ```
 
-**Tiny Mario** · default rarity 5
+**Tiny Mario** · 20 seconds · default rarity 5
+
+Mario shrinks to half size, making him harder to hit.
 
 ```
 /chaos now tiny_mario
 ```
 
-**Full Heal** · default rarity 5
+**Full Heal** · instant · default rarity 5
+
+Instantly refills your health.
 
 ```
 /chaos now heal
 ```
 
-**Wing Cap** · default rarity 5
+**Wing Cap** · instant · default rarity 5
+
+Gives you the Wing Cap.
 
 ```
 /chaos now wing_cap
 ```
 
-**Metal Cap** · default rarity 4
+**Metal Cap** · instant · default rarity 4
+
+Gives you the Metal Cap.
 
 ```
 /chaos now metal_cap
 ```
 
-**Coin Shower** · default rarity 5
+**Coin Shower** · 15 seconds · default rarity 5
+
+Coins rain down around you.
 
 ```
 /chaos now coin_shower
 ```
 
-**Bounce House** · default rarity 5
+**Bounce House** · 20 seconds · default rarity 5
+
+Every landing bounces you straight back up into a jump.
 
 ```
 /chaos now bounce_house
 ```
 
-**Featherweight** · default rarity 5
+**Featherweight** · 20 seconds · default rarity 5
+
+You fall slowly and float a little on the way up.
 
 ```
 /chaos now featherweight
 ```
 
-**Second Wind** · default rarity 5
+**Second Wind** · 25 seconds · default rarity 5
+
+Press A in mid-air for one extra jump (recharges when you land).
 
 ```
 /chaos now second_wind
 ```
 
-**Coin Magnet** · default rarity 4
+**Coin Magnet** · 20 seconds · default rarity 4
+
+Nearby coins fly towards you.
 
 ```
 /chaos now magnet
 ```
 
-**Shield Bubble** · default rarity 4
+**Shield Bubble** · 15 seconds · default rarity 4
+
+One random player sparkles and can't be hurt.
 
 ```
 /chaos now shield_bubble
 ```
 
-**Tailwind** · default rarity 5
+**Tailwind** · 15 seconds · default rarity 5
+
+The wind pushes you along in whatever direction you're heading.
 
 ```
 /chaos now tailwind
 ```
 
-**Hover Boots** · default rarity 5
+**Hover Boots** · 20 seconds · default rarity 5
+
+Hold A while falling to hover.
 
 ```
 /chaos now hover_boots
 ```
 
-**Rainbow Star** · default rarity 3
+**Rainbow Star** · 10 seconds · default rarity 3
+
+One random player becomes invincible and runs faster, with rainbow sparkles.
 
 ```
 /chaos now rainbow_star
 ```
 
-**Vanish Cap** · default rarity 4
+**Vanish Cap** · instant · default rarity 4
+
+Gives you the Vanish Cap.
 
 ```
 /chaos now vanish_cap
 ```
 
-**1-Up** · default rarity 3
+**1-Up** · instant · default rarity 3
+
+Gives you an extra life.
 
 ```
 /chaos now one_up
 ```
 
-**Regeneration** · default rarity 5
+**Regeneration** · 20 seconds · default rarity 5
+
+You heal one wedge of health every second.
 
 ```
 /chaos now regeneration
 ```
 
-**Safety Net** · default rarity 4
+**Safety Net** · 25 seconds · default rarity 4
+
+Falling into a pit puts you back where you last stood (once).
 
 ```
 /chaos now safety_net
 ```
 
-**No Fall Damage** · default rarity 5
+**No Fall Damage** · 25 seconds · default rarity 5
+
+Big falls don't hurt you.
 
 ```
 /chaos now no_fall_damage
 ```
 
-**Turbo Swim** · default rarity 3
+**Turbo Swim** · 25 seconds · default rarity 3
+
+You swim much faster, and you can't run out of air.
 
 ```
 /chaos now turbo_swim
 ```
 
-**Fireproof** · default rarity 4
+**Fireproof** · 20 seconds · default rarity 4
+
+Lava and explosions can't hurt you.
 
 ```
 /chaos now fireproof
 ```
 
-**Long Jump Rocket** · default rarity 5
+**Long Jump Rocket** · 20 seconds · default rarity 5
+
+Long jumps launch you twice as fast.
 
 ```
 /chaos now long_jump_rocket
 ```
 
-**Power Pound** · default rarity 4
+**Power Pound** · 25 seconds · default rarity 4
+
+Ground pounding blasts every enemy near you.
 
 ```
 /chaos now power_pound
 ```
 
-**Enemy Freeze** · default rarity 4
+**Enemy Freeze** · 15 seconds · default rarity 4
+
+Enemies that come close to you freeze in place.
 
 ```
 /chaos now enemy_freeze
 ```
 
-**Star Radar** · default rarity 3
+**Star Radar** · 25 seconds · default rarity 3
+
+A marker on screen points to the nearest star or red coin.
 
 ```
 /chaos now star_radar
 ```
 
-**Regroup** · default rarity 3
+**Regroup** · instant · default rarity 3
+
+Pulls everyone in the host's level to the host. Only with 2 or more players.
 
 ```
 /chaos now regroup
 ```
 
-**Guardian Angel** · default rarity 3
+**Guardian Angel** · 30 seconds · default rarity 3
+
+If you would die, you're saved instead (once).
 
 ```
 /chaos now guardian_angel
 ```
 
-**Cleanse** · default rarity 3
+**Cleanse** · instant · default rarity 3
+
+Ends every running Hinder straight away.
 
 ```
 /chaos now cleanse
 ```
 
-**Clear Skies** · default rarity 4
+**Clear Skies** · instant · default rarity 4
+
+Ends weather, fog and darkness Hinders.
 
 ```
 /chaos now clear_skies
 ```
 
-**Time Warp** · default rarity 4
+**Time Warp** · instant · default rarity 4
+
+Running Hinders lose half their time; running Helps get 15 seconds more.
 
 ```
 /chaos now time_warp
 ```
 
-**Lucky Vote** · default rarity 3
+**Lucky Vote** · instant · default rarity 3
+
+The next vote only offers Help effects.
 
 ```
 /chaos now lucky_vote
 ```
 
-**Cap Extender** · default rarity 4
+**Cap Extender** · 40 seconds · default rarity 4
+
+Wing, metal and vanish caps last twice as long.
 
 ```
 /chaos now cap_extender
 ```
 
-**Gills** · default rarity 5
+**Gills** · 40 seconds · default rarity 5
+
+You can breathe underwater.
 
 ```
 /chaos now gills
 ```
 
-**Air Control** · default rarity 5
+**Air Control** · 25 seconds · default rarity 5
+
+Steer freely while in the air.
 
 ```
 /chaos now air_control
 ```
 
-**Double Jump** · default rarity 5
+**Double Jump** · 25 seconds · default rarity 5
+
+Press A in mid-air to jump again.
 
 ```
 /chaos now double_jump
 ```
 
-**Flutter Jump** · default rarity 5
+**Flutter Jump** · 25 seconds · default rarity 5
+
+Hold A while falling to float for a moment.
 
 ```
 /chaos now flutter_jump
 ```
 
-**Double Coins** · default rarity 5
+**Double Coins** · 30 seconds · default rarity 5
+
+Every coin counts twice.
 
 ```
 /chaos now double_coins
 ```
 
-**Checkpoint** · default rarity 4
+**Checkpoint** · 30 seconds · default rarity 4
+
+Falling into a pit or touching lava puts you back where you last stood safely.
 
 ```
 /chaos now checkpoint
 ```
 
-**Stay After Star** · default rarity 4
+**Stay After Star** · 90 seconds · default rarity 4
+
+Collecting a star doesn't kick anyone out of the level.
 
 ```
 /chaos now stay_after_star
 ```
 
-**Teleport to Nearest Star** · default rarity 2
+**Teleport to Nearest Star** · instant · default rarity 2
+
+Teleports you to the nearest star.
 
 ```
 /chaos now teleport_star
 ```
 
-**Slow-Mo Enemies** · default rarity 5
+**Slow-Mo Enemies** · 20 seconds · default rarity 5
+
+Enemies move at half speed.
 
 ```
 /chaos now slow_mo_enemies
 ```
 
-**Shrink Ray** · default rarity 5
+**Shrink Ray** · 20 seconds · default rarity 5
+
+Enemies and other moving objects become tiny.
 
 ```
 /chaos now shrink_ray
 ```
 
-**Smart Bomb** · default rarity 3
+**Smart Bomb** · instant · default rarity 3
+
+Every enemy near each player is hit at once. Bosses are left alone.
 
 ```
 /chaos now smart_bomb
 ```
 
-**Enemies to Coins** · default rarity 3
+**Enemies to Coins** · instant · default rarity 3
+
+Every enemy near any player pops into a coin.
 
 ```
 /chaos now enemies_to_coins
 ```
 
-**Fire Breath** · default rarity 4
+**Fire Breath** · 25 seconds · default rarity 4
+
+Press B to breathe fire at enemies.
 
 ```
 /chaos now fire_breath
 ```
 
-**Red Coin Radar** · default rarity 4
+**Red Coin Radar** · 30 seconds · default rarity 4
+
+Arrows point to the level's red coins.
 
 ```
 /chaos now red_coin_radar
 ```
 
-**1-Up Magnet** · default rarity 3
+**1-Up Magnet** · 20 seconds · default rarity 3
+
+Every 1-Up in the level drifts towards you, and an extra one drops nearby.
 
 ```
 /chaos now one_up_magnet
 ```
 
-**Mega Long Jump** · default rarity 5
+**Mega Long Jump** · 25 seconds · default rarity 5
+
+Long jumps go much further.
 
 ```
 /chaos now mega_long_jump
@@ -316,415 +416,553 @@ paste it into the game chat and press Enter.
 
 ## Hinder effects
 
-**Heavy Gravity** · default rarity 6
+**Heavy Gravity** · 20 seconds · default rarity 6
+
+Strong gravity: jumps are short and you fall fast.
 
 ```
 /chaos now heavy_gravity
 ```
 
-**Slow Motion Legs** · default rarity 6
+**Slow Motion Legs** · 15 seconds · default rarity 6
+
+You walk and run in slow motion.
 
 ```
 /chaos now slow_walk
 ```
 
-**Giant Mario** · default rarity 5
+**Giant Mario** · 20 seconds · default rarity 5
+
+Mario grows to twice his size, making him a big target.
 
 ```
 /chaos now giant_mario
 ```
 
-**Brain Freeze** · default rarity 5
+**Brain Freeze** · 3 seconds · default rarity 5
+
+One random player is frozen in place for a few seconds.
 
 ```
 /chaos now freeze
 ```
 
-**Surprise Shove** · default rarity 5
+**Surprise Shove** · instant · default rarity 5
+
+One random player gets shoved forwards off their feet.
 
 ```
 /chaos now knockback
 ```
 
-**Earthquake** · default rarity 5
+**Earthquake** · 12 seconds · default rarity 5
+
+The screen rumbles and players on the ground keep tripping over.
 
 ```
 /chaos now earthquake
 ```
 
-**Blizzard** · default rarity 4
+**Blizzard** · 20 seconds · default rarity 4
+
+A snowstorm with strong wind. Stand still too long and you freeze solid.
 
 ```
 /chaos now blizzard
 ```
 
-**Gravity Well** · default rarity 4
+**Gravity Well** · 12 seconds · default rarity 4
+
+Everyone is dragged towards one player.
 
 ```
 /chaos now gravity_well
 ```
 
-**Fire Storm** · default rarity 4
+**Fire Storm** · 15 seconds · default rarity 4
+
+Fireballs rain down around you.
 
 ```
 /chaos now fire_storm
 ```
 
-**Meteor Shower** · default rarity 3
+**Meteor Shower** · 12 seconds · default rarity 3
+
+Big meteors fall from the sky. Watch for the warning rings.
 
 ```
 /chaos now meteor_shower
 ```
 
-**Sticky Shoes** · default rarity 5
+**Sticky Shoes** · 20 seconds · default rarity 5
+
+Every landing glues you to the ground for a moment.
 
 ```
 /chaos now sticky_shoes
 ```
 
-**Rubber Legs** · default rarity 5
+**Rubber Legs** · 20 seconds · default rarity 5
+
+Jump heights are random and your speed keeps wobbling.
 
 ```
 /chaos now rubber_legs
 ```
 
-**Spaghetti Controls** · default rarity 4
+**Spaghetti Controls** · 20 seconds · default rarity 4
+
+The stick's direction slowly twists around.
 
 ```
 /chaos now spaghetti_controls
 ```
 
-**Reverse Controls** · default rarity 4
+**Reverse Controls** · 15 seconds · default rarity 4
+
+The stick is reversed: left is right and up is down.
 
 ```
 /chaos now reverse_controls
 ```
 
-**Heavy Cap** · default rarity 5
+**Heavy Cap** · 20 seconds · default rarity 5
+
+Your cap weighs you down: shorter jumps, faster falls and slower running.
 
 ```
 /chaos now heavy_cap
 ```
 
-**Slippery Floor** · default rarity 5
+**Slippery Floor** · 20 seconds · default rarity 5
+
+Every floor is as slippery as ice.
 
 ```
 /chaos now slippery_floor
 ```
 
-**Dizzy** · default rarity 4
+**Dizzy** · 15 seconds · default rarity 4
+
+Your steering drifts and every jump spins you in a random direction.
 
 ```
 /chaos now dizzy
 ```
 
-**Drunk** · default rarity 3
+**Drunk** · 18 seconds · default rarity 3
+
+Hazy vision and steering that sways from side to side.
 
 ```
 /chaos now drunk
 ```
 
-**The Floor Is Lava** · default rarity 4
+**The Floor Is Lava** · 20 seconds · default rarity 4
+
+The ground burns you. Stay in the air!
 
 ```
 /chaos now lava_floor
 ```
 
-**Wind Gusts** · default rarity 5
+**Wind Gusts** · 20 seconds · default rarity 5
+
+Gusts of wind keep shoving you around.
 
 ```
 /chaos now wind_gusts
 ```
 
-**Ice Rink** · default rarity 4
+**Ice Rink** · 20 seconds · default rarity 4
+
+The whole level turns into an ice rink.
 
 ```
 /chaos now ice_rink
 ```
 
-**Lights Out** · default rarity 3
+**Lights Out** · 20 seconds · default rarity 3
+
+The lights go out, with only a small glow around each player.
 
 ```
 /chaos now darkness
 ```
 
-**Thick Fog** · default rarity 3
+**Thick Fog** · 20 seconds · default rarity 3
+
+Thick fog hides everything more than a short distance away.
 
 ```
 /chaos now fog
 ```
 
-**Rising Water** · default rarity 2
+**Rising Water** · 15 seconds · default rarity 2
+
+The water level rises (only in levels with water).
 
 ```
 /chaos now rising_water
 ```
 
-**Bomb Rain** · default rarity 3
+**Bomb Rain** · 14 seconds · default rarity 3
+
+Bob-ombs fall from the sky around you.
 
 ```
 /chaos now bomb_rain
 ```
 
-**Lightning Storm** · default rarity 3
+**Lightning Storm** · 15 seconds · default rarity 3
+
+The sky darkens and lightning strikes where the warning rings appear.
 
 ```
 /chaos now lightning_storm
 ```
 
-**Hot Potato** · default rarity 3
+**Hot Potato** · 20 seconds · default rarity 3
+
+One player holds a bomb; touch another player to pass it. Whoever holds it at the end explodes.
 
 ```
 /chaos now hot_potato
 ```
 
-**Lava Rising** · default rarity 2
+**Lava Rising** · 15 seconds · default rarity 2
+
+The water rises and burns (levels without water get The Floor Is Lava instead).
 
 ```
 /chaos now lava_rising
 ```
 
-**Low-Res Mode** · default rarity 3
+**Low-Res Mode** · 15 seconds · default rarity 3
+
+A chunky pixel grid and scanlines cover the screen.
 
 ```
 /chaos now low_res
 ```
 
-**Spotlight** · default rarity 3
+**Spotlight** · 15 seconds · default rarity 3
+
+Everything is black except a circle around your Mario.
 
 ```
 /chaos now spotlight
 ```
 
-**Boo Mode** · default rarity 3
+**Boo Mode** · 15 seconds · default rarity 3
+
+A random player becomes a Boo that drifts where it likes and barely steers.
 
 ```
 /chaos now boo_mode
 ```
 
-**Bird Attack** · default rarity 3
+**Bird Attack** · 14 seconds · default rarity 3
+
+A bird swoops in, grabs a random player and carries them off.
 
 ```
 /chaos now bird_attack
 ```
 
-**Tilted Screen** · default rarity 4
+**Tilted Screen** · 20 seconds · default rarity 4
+
+The whole view is tilted sideways.
 
 ```
 /chaos now tilted_screen
 ```
 
-**Camera Shake** · default rarity 5
+**Camera Shake** · 15 seconds · default rarity 5
+
+The camera keeps shaking.
 
 ```
 /chaos now camera_shake
 ```
 
-**Camera Freeze** · default rarity 3
+**Camera Freeze** · 12 seconds · default rarity 3
+
+The camera stops following you.
 
 ```
 /chaos now camera_freeze
 ```
 
-**Spinning Camera** · default rarity 4
+**Spinning Camera** · 20 seconds · default rarity 4
+
+The camera slowly circles around you.
 
 ```
 /chaos now spinning_camera
 ```
 
-**Zoom In and Out** · default rarity 4
+**Zoom In and Out** · 20 seconds · default rarity 4
+
+The camera keeps zooming in and out.
 
 ```
 /chaos now zoom_camera
 ```
 
-**Invisible Mario** · default rarity 4
+**Invisible Mario** · 20 seconds · default rarity 4
+
+Every Mario is invisible. Only the shadows give you away.
 
 ```
 /chaos now invisible_mario
 ```
 
-**Wrong Way Mario** · default rarity 5
+**Wrong Way Mario** · 20 seconds · default rarity 5
+
+Mario faces backwards but still moves the way you push.
 
 ```
 /chaos now wrong_way
 ```
 
-**Spinning Mario** · default rarity 4
+**Spinning Mario** · 15 seconds · default rarity 4
+
+Mario keeps spinning around.
 
 ```
 /chaos now spinning_mario
 ```
 
-**Moonwalk** · default rarity 4
+**Moonwalk** · 15 seconds · default rarity 4
+
+Walking forwards moves you backwards.
 
 ```
 /chaos now moonwalk
 ```
 
-**Always Running** · default rarity 5
+**Always Running** · 20 seconds · default rarity 5
+
+You can't walk: it's full speed or nothing.
 
 ```
 /chaos now always_running
 ```
 
-**Random Trips** · default rarity 5
+**Random Trips** · 20 seconds · default rarity 5
+
+While running you sometimes trip and fall flat on your belly.
 
 ```
 /chaos now random_trips
 ```
 
-**Ground Pound Every Fall** · default rarity 4
+**Ground Pound Every Fall** · 18 seconds · default rarity 4
+
+You ground pound whenever you start falling.
 
 ```
 /chaos now ground_pound_fall
 ```
 
-**Tiny Hops** · default rarity 5
+**Tiny Hops** · 18 seconds · default rarity 5
+
+Every jump is just a little hop.
 
 ```
 /chaos now tiny_hops
 ```
 
-**Stuck Crouching** · default rarity 4
+**Stuck Crouching** · 12 seconds · default rarity 4
+
+Z is stuck down, so you're always crouching.
 
 ```
 /chaos now stuck_crouching
 ```
 
-**Health Drain** · default rarity 4
+**Health Drain** · 20 seconds · default rarity 4
+
+You lose a wedge of health every 4 seconds (it never takes the last one).
 
 ```
 /chaos now health_drain
 ```
 
-**Coin Drain** · default rarity 5
+**Coin Drain** · 20 seconds · default rarity 5
+
+You lose a coin every second.
 
 ```
 /chaos now coin_drain
 ```
 
-**Lose a Life** · default rarity 3
+**Lose a Life** · instant · default rarity 3
+
+You lose a life (never below 1).
 
 ```
 /chaos now lose_life
 ```
 
-**Random Cap** · default rarity 4
+**Random Cap** · 20 seconds · default rarity 4
+
+Your cap keeps switching between normal, wing, metal and vanish.
 
 ```
 /chaos now random_cap
 ```
 
-**Instant Death** · default rarity 2
+**Instant Death** · instant · default rarity 2
+
+One random player just dies.
 
 ```
 /chaos now instant_death
 ```
 
-**Music Speed** · default rarity 4
+**Music Speed** · 20 seconds · default rarity 4
+
+The level music plays very slowly or very fast.
 
 ```
 /chaos now music_speed
 ```
 
-**Enemies Double Speed** · default rarity 5
+**Enemies Double Speed** · 20 seconds · default rarity 5
+
+Enemies and moving objects go twice as fast.
 
 ```
 /chaos now enemy_double_speed
 ```
 
-**All Enemies Giant** · default rarity 4
+**All Enemies Giant** · 20 seconds · default rarity 4
+
+Every enemy becomes giant.
 
 ```
 /chaos now giant_enemies
 ```
 
-**Random Object Sizes** · default rarity 4
+**Random Object Sizes** · 20 seconds · default rarity 4
+
+Objects in the level get random sizes.
 
 ```
 /chaos now random_sizes
 ```
 
-**Statue Enemies** · default rarity 4
+**Statue Enemies** · 20 seconds · default rarity 4
+
+Enemies turn into statues: frozen, invincible, and touching them hurts.
 
 ```
 /chaos now enemy_frozen_pose
 ```
 
-**Cursed Textures** · default rarity 3
+**Cursed Textures** · 20 seconds · default rarity 3
+
+The whole level is covered in one character's face. "All is Bowser!"
 
 ```
 /chaos now cursed_textures
 ```
 
-**Toad's Tutorial** · default rarity 3
+**Toad's Tutorial** · 60 seconds · default rarity 3
+
+Toad gives you a long, pointless tutorial. Mash A to get through it.
 
 ```
 /chaos now toad_tutorial
 ```
 
-**Wall Runner** · default rarity 4
+**Wall Runner** · 20 seconds · default rarity 4
+
+Walls grab you: you run up them, and can run sideways along them with the stick.
 
 ```
 /chaos now wall_runner
 ```
 
-**Teleport into the Sky** · default rarity 3
+**Teleport into the Sky** · instant · default rarity 3
+
+Teleports you high into the sky for a long fall.
 
 ```
 /chaos now teleport_sky
 ```
 
-**Respawn to Castle** · default rarity 1
+**Respawn to Castle** · instant · default rarity 1
+
+Sends you back to the castle, with a Bowser laugh.
 
 ```
 /chaos now respawn_castle
 ```
 
-**Stick Only Goes One Way** · default rarity 4
+**Stick Only Goes One Way** · 15 seconds · default rarity 4
+
+The stick only works in one direction: up, down, left or right.
 
 ```
 /chaos now stick_one_way
 ```
 
-**Shell Ride** · default rarity 3
+**Shell Ride** · instant · default rarity 3
+
+Puts you on a Koopa shell.
 
 ```
 /chaos now shell_ride
 ```
 
-**Scuttlebug Ambush** · default rarity 4
+**Scuttlebug Ambush** · 30 seconds · default rarity 4
+
+Three Scuttlebugs drop from above. They vanish after 30 seconds.
 
 ```
 /chaos now scuttlebug_ambush
 ```
 
-**Mario Goombas** · default rarity 4
+**Mario Goombas** · 30 seconds · default rarity 4
+
+Goombas that look like Mario chase you from far away. They vanish after 30 seconds.
 
 ```
 /chaos now mario_goombas
 ```
 
-**Water Bomb Ambush** · default rarity 4
+**Water Bomb Ambush** · 15 seconds · default rarity 4
+
+Water bombs drop fast around you. Watch for the warning rings.
 
 ```
 /chaos now water_bomb_ambush
 ```
 
-**Everything Follows You** · default rarity 4
+**Everything Follows You** · 20 seconds · default rarity 4
+
+Enemies and objects slowly drift towards you.
 
 ```
 /chaos now everything_follows
 ```
 
-**Random Text Boxes** · default rarity 4
+**Random Text Boxes** · 25 seconds · default rarity 4
+
+Random text boxes from the game keep popping up.
 
 ```
 /chaos now random_text_boxes
 ```
 
-**Random Colours** · default rarity 4
+**Random Colours** · 20 seconds · default rarity 4
+
+Every player's colours keep changing.
 
 ```
 /chaos now random_colours
@@ -734,25 +972,33 @@ paste it into the game chat and press Enter.
 
 Bosses are rare, last 1 to 3 minutes and never drop a star.
 
-**Mega Goomba** · default rarity 1
+**Mega Goomba** · 1 to 3 minutes · default rarity 1
+
+A giant Goomba boss. Stomp it 3 times to win.
 
 ```
 /chaos now boss_goomba
 ```
 
-**Wiggler** · default rarity 1
+**Wiggler** · 1 to 3 minutes · default rarity 1
+
+Wiggler appears, anywhere. Jump on his head to beat him.
 
 ```
 /chaos now boss_wiggler
 ```
 
-**King Whomp** · default rarity 1
+**King Whomp** · 1 to 3 minutes · default rarity 1
+
+King Whomp appears. Ground pound his back when he falls.
 
 ```
 /chaos now boss_king_whomp
 ```
 
-**Big Boo** · default rarity 1
+**Big Boo** · 1 to 3 minutes · default rarity 1
+
+Big Boo appears. Hit him from behind.
 
 ```
 /chaos now boss_big_boo
