@@ -14,6 +14,8 @@ Inspired by [Chaos Mod for GTA V](https://github.com/gta-chaos-mod/ChaosModV).
 
 ## Downloads
 
+**Website:** [jayconius.github.io/chaos-dx-sm64](https://jayconius.github.io/chaos-dx-sm64/)
+
 | | Download | What it is |
 |---|---|---|
 | **Chaos DX mod** | [**Latest mod release**](https://github.com/Jayconius/chaos-dx-sm64/releases/tag/mod-v1.2.0) | The mod for sm64coopdx (a `chaos` folder) |
