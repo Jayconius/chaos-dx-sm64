@@ -1,10 +1,11 @@
-<p align="center"><img src="docs/images/banner.svg" alt="Chaos DX SM64 (Twitch Integrated)" width="100%"></p>
+<p align="center"><img src="docs/images/banner.svg" alt="Chaos DX: a Super Mario 64 chaos mod for sm64coopdx with Twitch chat voting" width="100%"></p>
 
-# Chaos DX SM64 (Twitch Integrated)
+# Chaos DX: Super Mario 64 Chaos Mod for sm64coopdx (Twitch Integrated)
 
-A chaos mod for **[sm64coopdx](https://github.com/coop-deluxe/sm64coopdx)** (Super Mario 64 Coop Deluxe). Every few seconds
+A **Super Mario 64 chaos mod** for **[sm64coopdx](https://github.com/coop-deluxe/sm64coopdx)** (SM64 Coop Deluxe, the
+online co-op successor to sm64ex-coop). Play solo or online multiplayer with friends. Every few seconds
 something happens to the lobby: moon gravity, a blizzard, a meteor shower, reversed controls, a boss fight. You pick
-how effects are chosen: at random, by a vote in the game, or by **your Twitch chat** typing numbers.
+how effects are chosen: at random, by a vote in the game, or by **your Twitch chat** typing numbers, so viewers decide what happens to the streamer.
 
 Inspired by [Chaos Mod for GTA V](https://github.com/gta-chaos-mod/ChaosModV).
 
@@ -21,8 +22,8 @@ Inspired by [Chaos Mod for GTA V](https://github.com/gta-chaos-mod/ChaosModV).
 The game itself is **not** included. You need your own copy of sm64coopdx. Built and tested with **sm64coopdx v1.5.1**.
 
 <p align="center">
-  <img src="docs/images/overlay-mario64.png" alt="Mario 64 style vote overlay" width="49%">
-  <img src="docs/images/overlay-classic.png" alt="Classic style vote overlay" width="49%">
+  <img src="docs/images/overlay-mario64.png" alt="Twitch chat vote overlay for OBS in Mario 64 style" width="49%">
+  <img src="docs/images/overlay-classic.png" alt="Twitch chat vote overlay for OBS in classic style" width="49%">
 </p>
 
 ---
@@ -88,7 +89,7 @@ Pause the game, open the **mod menu**, and find **Chaos settings**:
 A small Windows app (about 3 MB, no installer) that reads your Twitch chat and sends the votes to the game. It reads
 chat as a guest, so **no Twitch login or password is needed**: just your channel name.
 
-<p align="center"><img src="docs/images/dock.png" alt="Stats dock" width="320"></p>
+<p align="center"><img src="docs/images/dock.png" alt="OBS stats dock showing Twitch votes and active chaos effects" width="320"></p>
 
 ### Setting it up
 
@@ -164,6 +165,32 @@ and `chaos.modfs`). If you start the game with a custom `--savepath`, the app wo
   Tests: `cargo test --release` in `companion/src-tauri`.
 - Testing without Twitch or the game: [`tests/fake_twitch.py`](tests/fake_twitch.py) (a fake chat),
   [`tests/fake_app.py`](tests/fake_app.py) and [`tests/fake_state_server.py`](tests/fake_state_server.py).
+
+## FAQ
+
+**Is there a chaos mod for Super Mario 64?**
+Yes, this is one. Chaos DX runs inside sm64coopdx and fires a random effect every few seconds, like the GTA V chaos
+mod. It is a Lua mod, so there is no ROM patching: drop the folder in `mods` and turn it on.
+
+**How do I let Twitch chat control Super Mario 64?**
+Install the mod, run the free [Chaos Companion app](#chaos-companion-app-twitch-voting), type your channel name and set
+**Source** to Twitch. Chat votes by typing a number. No Twitch login, bot account or API key is needed.
+
+**Does it work in single player?**
+Yes. Host a game on your own and the chaos still runs. A few effects (like Regroup) only show up with 2 or more players.
+
+**Does it work in online co-op?**
+Yes. Only the host needs the mod; players who join download it automatically, and every player sees the same effects.
+
+**Does it work with sm64ex-coop or other SM64 PC ports?**
+It is made for sm64coopdx (built and tested on v1.5.1). Older sm64ex-coop versions and other ports aren't supported.
+
+**Is this Kaze's *Super Mario 64: Chaos Edition*?**
+No. Chaos Edition is a separate, much older ROM hack. Chaos DX is a new mod with its own effects, voting and Twitch
+integration.
+
+**Is it free?**
+Yes, the mod and the app are free and open source ([MIT](LICENSE)). You need your own copy of sm64coopdx.
 
 ## Not affiliated
 
