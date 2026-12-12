@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chaos DX: Super Mario 64 Chaos Mod for sm64coopdx with Twitch Voting</title>
+<meta name="description" content="A free Super Mario 64 chaos mod for sm64coopdx (SM64 Coop Deluxe). 123 random effects and bosses, picked by RNG, a lobby vote or Twitch chat. Solo or online co-op, with OBS overlays.">
+<link rel="canonical" href="https://jayconius.github.io/chaos-dx-sm64/">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chaos DX">
+<meta property="og:title" content="Chaos DX: Super Mario 64 Chaos Mod for sm64coopdx with Twitch Voting">
+<meta property="og:description" content="A free Super Mario 64 chaos mod for sm64coopdx (SM64 Coop Deluxe). 123 random effects and bosses, picked by RNG, a lobby vote or Twitch chat. Solo or online co-op, with OBS overlays.">
+<meta property="og:url" content="https://jayconius.github.io/chaos-dx-sm64/">
+<meta property="og:image" content="https://jayconius.github.io/chaos-dx-sm64/images/social.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Chaos DX", "alternateName": "Chaos DX SM64", "applicationCategory": "GameApplication", "applicationSubCategory": "Game mod", "operatingSystem": "Windows, Linux, macOS (wherever sm64coopdx runs)", "description": "A Super Mario 64 chaos mod for sm64coopdx with 123 effects, picked at random, by a lobby vote or by Twitch chat.", "url": "https://jayconius.github.io/chaos-dx-sm64/", "downloadUrl": "https://github.com/Jayconius/chaos-dx-sm64/releases/tag/mod-v1.2.0", "softwareVersion": "1.2.0", "license": "https://opensource.org/licenses/MIT", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "image": "https://jayconius.github.io/chaos-dx-sm64/images/social.png", "author": {"@type": "Person", "name": "Jayconius", "url": "https://github.com/Jayconius"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is there a chaos mod for Super Mario 64?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, Chaos DX is one. It runs inside sm64coopdx and fires a random effect every few seconds, like the GTA V chaos mod. It is a Lua mod, so there is no ROM patching: drop the folder in mods and turn it on."}}, {"@type": "Question", "name": "How do I let Twitch chat control Super Mario 64?", "acceptedAnswer": {"@type": "Answer", "text": "Install the mod, run the free Chaos Companion app, type your channel name and set Source to Twitch. Chat votes by typing a number. No Twitch login, bot account or API key is needed."}}, {"@type": "Question", "name": "Does it work in single player?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Host a game on your own and the chaos still runs. A few effects (like Regroup) only show up with 2 or more players."}}, {"@type": "Question", "name": "Does it work in online co-op?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Only the host needs the mod: players who join download it automatically, and every player sees the same effects."}}, {"@type": "Question", "name": "Does it work with sm64ex-coop or other SM64 PC ports?", "acceptedAnswer": {"@type": "Answer", "text": "It is made for sm64coopdx (built and tested on v1.5.1). Older sm64ex-coop versions and other ports aren't supported."}}, {"@type": "Question", "name": "Is this Kaze's Super Mario 64: Chaos Edition?", "acceptedAnswer": {"@type": "Answer", "text": "No. Chaos Edition is a separate, much older ROM hack. Chaos DX is a new mod with its own effects, voting and Twitch integration."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the mod and the app are free and open source (MIT licence). You need your own copy of sm64coopdx."}}]}</script>
+</head>
+<body>
+<header class="top"><nav>
+  <a class="brand" href="./">Chaos DX</a>
+  <a href="./#download">Download</a>
+  <a href="effects.html">Effects</a>
+  <a href="./#twitch">Twitch voting</a>
+  <a href="./#faq">FAQ</a>
+  <a href="https://github.com/Jayconius/chaos-dx-sm64">GitHub</a>
+</nav></header>
+<main>
+
+<section class="hero">
+  <img src="images/banner.svg" alt="Chaos DX: a Super Mario 64 chaos mod for sm64coopdx" width="1280" height="320">
+  <h1>Chaos DX: a Super Mario 64 chaos mod with Twitch chat voting</h1>
+  <p class="lead">A chaos mod for <a href="https://github.com/coop-deluxe/sm64coopdx">sm64coopdx</a> (SM64 Coop
+  Deluxe, the online co-op successor to sm64ex-coop). Every few seconds something happens to the lobby: moon gravity,
+  a blizzard, a meteor shower, reversed controls, a boss fight. Effects are picked at random, by a vote in the game,
+  or by <b>your Twitch chat</b> typing numbers. Play solo or online with friends. Inspired by Chaos Mod for GTA V.</p>
+  <div class="buttons" id="download">
+    <a class="btn main" href="https://github.com/Jayconius/chaos-dx-sm64/releases/tag/mod-v1.2.0">Download the mod (v1.2.0)</a>
+    <a class="btn" href="https://github.com/Jayconius/chaos-dx-sm64/releases/tag/companion-v0.1.0">Chaos Companion app for Twitch</a>
+    <a class="btn" href="effects.html">See all 123 effects</a>
+  </div>
+  <p class="small">Free and open source. The game is not included: you need your own copy of sm64coopdx
+  (built and tested with v1.5.1).</p>
+</section>
+
+<section>
+  <h2>What it does</h2>
+  <ul>
+    <li><b>123 effects: 50 Help, 69 Hinder and 4 bosses.</b> Movement, controls, camera tricks, weather, falling meteors and bombs, a Boo you can barely
+    steer, a bird that carries you off, wall running, Mario-faced Goombas and more. Some of them: Speed Boost, Moon Gravity, Super Jump, Heavy Gravity, Slow Motion Legs, Giant Mario, Brain Freeze, Surprise Shove.
+    <a href="effects.html">Full effects list</a>.</li>
+    <li><b>Three ways to pick effects:</b> random (RNG), a lobby vote (<code>/vote 1-9</code>), or a Twitch chat vote
+    with the Companion app.</li>
+    <li><b>Greed meter:</b> if the lobby keeps voting Help, fewer Help options show up. Three Hinders in a row earns a
+    longer Help.</li>
+    <li><b>Bosses</b> (Mega Goomba, Wiggler, King Whomp, Big Boo): beatable anywhere, last 1 to 3 minutes and never
+    drop a star.</li>
+    <li><b>Online co-op:</b> everything is synced from the host, so every player sees the same chaos.</li>
+    <li><b>Host settings</b> in the mod menu: how often each effect shows up, timings, vote options, boss placement
+    and more. Works with a controller.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>How to install the Super Mario 64 chaos mod</h2>
+  <ol>
+    <li>Download <b>chaos-dx-mod.zip</b> from the <a href="https://github.com/Jayconius/chaos-dx-sm64/releases/tag/mod-v1.2.0">latest mod release</a>.</li>
+    <li>Unzip it. You get a folder called <b>chaos</b>. Keep that name.</li>
+    <li>Put the <b>chaos</b> folder in the <b>mods</b> folder next to <code>sm64coopdx.exe</code>
+    (or in <code>%APPDATA%\sm64coopdx\mods</code>).</li>
+    <li>Start sm64coopdx, choose <b>Host</b>, open <b>Mods</b> and turn on <b>Chaos DX</b>.</li>
+    <li>Host the game. Players who join get the mod automatically.</li>
+  </ol>
+  <p>Full setup, settings and chat commands are in the <a href="https://github.com/Jayconius/chaos-dx-sm64#readme">README</a>.</p>
+</section>
+
+<section id="twitch">
+  <h2>Twitch chat voting and OBS overlays</h2>
+  <p>The <a href="https://github.com/Jayconius/chaos-dx-sm64/releases/tag/companion-v0.1.0">Chaos Companion app</a> is a small Windows app (about 3 MB, no installer) that reads
+  your Twitch chat and sends the votes to the game. It reads chat as a guest, so <b>no Twitch login or password is
+  needed</b>: just your channel name. Viewers vote by typing a number, one vote per chatter per round.</p>
+  <ul>
+    <li><b>Vote overlay</b> for OBS (a Browser source) in four styles: Classic, Transparent, Minimal and Mario 64.</li>
+    <li><b>Stats dock</b> for OBS with live votes, active effects, streaks, lobby luck and the latest voters.</li>
+    <li><b>Co-hosts:</b> streaming together in the same game? Every co-host's chat votes count.</li>
+  </ul>
+  <div class="shots">
+    <img src="images/overlay-mario64.png" alt="Twitch chat vote overlay for OBS in Mario 64 style" width="520" height="340" loading="lazy">
+    <img src="images/overlay-classic.png" alt="Twitch chat vote overlay for OBS in classic style" width="520" height="300" loading="lazy">
+    <img src="images/dock.png" alt="OBS stats dock showing Twitch votes and active chaos effects" width="440" height="760" loading="lazy">
+  </div>
+</section>
+
+<section id="faq">
+  <h2>FAQ</h2>
+  <details><summary>Is there a chaos mod for Super Mario 64?</summary><p>Yes, Chaos DX is one. It runs inside sm64coopdx and fires a random effect every few seconds, like the GTA V chaos mod. It is a Lua mod, so there is no ROM patching: drop the folder in <code>mods</code> and turn it on.</p></details>
+<details><summary>How do I let Twitch chat control Super Mario 64?</summary><p>Install the mod, run the free Chaos Companion app, type your channel name and set <b>Source</b> to Twitch. Chat votes by typing a number. No Twitch login, bot account or API key is needed.</p></details>
+<details><summary>Does it work in single player?</summary><p>Yes. Host a game on your own and the chaos still runs. A few effects (like Regroup) only show up with 2 or more players.</p></details>
+<details><summary>Does it work in online co-op?</summary><p>Yes. Only the host needs the mod: players who join download it automatically, and every player sees the same effects.</p></details>
+<details><summary>Does it work with sm64ex-coop or other SM64 PC ports?</summary><p>It is made for sm64coopdx (built and tested on v1.5.1). Older sm64ex-coop versions and other ports aren't supported.</p></details>
+<details><summary>Is this Kaze&#x27;s Super Mario 64: Chaos Edition?</summary><p>No. Chaos Edition is a separate, much older ROM hack. Chaos DX is a new mod with its own effects, voting and Twitch integration.</p></details>
+<details><summary>Is it free?</summary><p>Yes, the mod and the app are free and open source (MIT licence). You need your own copy of sm64coopdx.</p></details>
+</section>
+
+</main>
+<footer>
+  <p>Not affiliated with or endorsed by Nintendo, the sm64coopdx team, or Kaze Emanuar's <i>Super Mario 64: Chaos
+  Edition</i>. Super Mario 64 is a trademark of Nintendo. No game files or ROMs are included.</p>
+  <p>Made with the help of AI (Anthropic's Claude), directed, tested and played by Jayconius.
+  <a href="https://github.com/Jayconius/chaos-dx-sm64">Source on GitHub</a> · MIT licence.</p>
+</footer>
+</body>
+</html>
